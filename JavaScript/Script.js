@@ -6,7 +6,28 @@ function searchMovie() {
     fetch(url)
         .then(response => response.json())
         .then(data => {
-            console.log(data);
+            let search = document.getElementById("contenu");
+
+            search.innerHTML = `
+                <div class="img-film">
+                    <img class="img-film" src="${data.Poster}" alt="Affiche du film ${data.Title}">
+                </div>
+                <div class="info">
+                    <h1>Titre : ${data.Title}</h1>
+                    <p><strong>Genre :</strong> ${data.Genre}</p>
+                    <p><strong>Réalisé :</strong> ${data.Released}</p>
+                    <p><strong>Directeur :</strong> ${data.Director}</p>
+                    <p><strong>Acteurs :</strong> ${data.Actors}</p>
+                    <p><strong>Langue :</strong> ${data.Language}</p>
+                    <p><strong>Awards :</strong> ${data.Awards}</p>
+                    <p><strong>durée :</strong> ${data.Runtime}ute</p>
+                </div>
+                <div class="Plot">
+                    <h2>Résumée : </h2>
+                    <p>${data.Plot}</p>
+                </div>
+                `
+                
         })
         .catch(error => {
             console.error("Erreur :", error);
