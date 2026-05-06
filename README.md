@@ -1,6 +1,6 @@
 <h1 align="center">FilmeInfo</h1>
     
-**Description :** 
+**Description :** <br>
 FilmInfo est un site web qui référence les données des films (réalisateur, date de sortie, etc.).
 
 **Outils utilisés :**
