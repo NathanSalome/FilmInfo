@@ -1,6 +1,6 @@
-<h1 align="center">FilmeInfo</h1>
-    
-**Description :** <br>
+<h1 align="center">FilmInfo</h1>
+
+**Description :**  
 FilmInfo est un site web qui référence les données des films (réalisateur, date de sortie, etc.).
 
 **Outils utilisés :**
@@ -12,5 +12,5 @@ FilmInfo est un site web qui référence les données des films (réalisateur, d
 * ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visual-studio-code&logoColor=white)
 * ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
-**Api utilisé :**
+**API utilisée :**
 * ![OMDb API](https://img.shields.io/badge/OMDb%20API-F5C518?logo=imdb&logoColor=black)
