@@ -1,7 +1,16 @@
 <h1 align="center">FilmInfo</h1>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Terminé-brightgreen" alt="Status">
+</p>
+
 **Description :**  
-FilmInfo est un site web qui référence les données des films (réalisateur, date de sortie, etc.).
+FilmInfo est un site web qui référence les données cinématographiques. Il permet d'obtenir rapidement des informations détaillées sur n'importe quel film (réalisation, année de sortie, synopsis, etc.).
+
+**Fonctionnalités :**
+* Recherche de films via la base de données OMDb.
+* Affichage des détails techniques (réalisateur, acteurs, date).
+* Interface responsive et intuitive.
 
 **Outils utilisés :**
 * ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -14,3 +23,9 @@ FilmInfo est un site web qui référence les données des films (réalisateur, d
 
 **API utilisée :**
 * ![OMDb API](https://img.shields.io/badge/OMDb%20API-F5C518?logo=imdb&logoColor=black)
+
+---
+
+### 🚀 Aperçu du projet
+> [!TIP]
+> Vous pouvez tester la version en ligne ici : [FilmInfo](https://zrekso.github.io/FilmInfo/)
