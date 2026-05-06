@@ -5,12 +5,12 @@
 </p>
 
 **Description :**  
-FilmInfo est un site web qui référence les données cinématographiques. Il permet d'obtenir rapidement des informations détaillées sur n'importe quel film (réalisation, année de sortie, synopsis, etc.).
+FilmInfo est un site web qui référence des données de films. Il permet d'obtenir rapidement des informations détaillées sur n'importe quel film (description, année de sortie, etc.).
 
 **Fonctionnalités :**
-* Recherche de films via la base de données OMDb.
+* Recherche de films via l'API OMDb.
 * Affichage des détails techniques (réalisateur, acteurs, date).
-* Interface responsive et intuitive.
+* Interface responsive.
 
 **Outils utilisés :**
 * ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
