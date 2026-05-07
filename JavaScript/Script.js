@@ -7,7 +7,7 @@ function searchMovie() {
         .then(response => response.json())
         .then(data => {
             let search = document.getElementById("contenu");
-
+            
             search.innerHTML = `
                 <div class="img-film">
                     <img class="img-film" src="${data.Poster}" alt="Affiche du film ${data.Title}">
