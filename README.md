@@ -28,4 +28,4 @@ FilmInfo est un site web qui référence des données de films. Il permet d'obte
 
 ### 🚀 Aperçu du projet
 > [!TIP]
-> Vous pouvez tester la version en ligne ici : [FilmInfo](https://zrekso.github.io/FilmInfo/)
+> Vous pouvez tester la version en ligne ici : [FilmInfo](https://film-info-five.vercel.app/)
