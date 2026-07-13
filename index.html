@@ -10,9 +10,9 @@
 </head>
 <body>
     <header>
-        <form>
+        <form onsubmit="return handleSearch(event)">
             <input id="search" type="search" placeholder="Chercher un Film">
-            <button type="button" id="btn-search" onclick="searchMovie()">Chercher</button>
+            <button type="submit" id="btn-search">Chercher</button>
         </form>
     </header>
 

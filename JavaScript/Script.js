@@ -1,3 +1,9 @@
+function handleSearch(event) {
+    event.preventDefault(); // evite chargement de la page
+    searchMovie();
+    return false;
+}
+
 function searchMovie() {
     let input = document.getElementById("search").value;
 
